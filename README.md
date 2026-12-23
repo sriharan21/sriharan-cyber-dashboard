@@ -4,7 +4,7 @@ A minimalist, white-themed personal portfolio for Sriharan, a first-year B.E. Cy
 
 The portfolio highlights cybersecurity learning, photography, videography, creative interests, education, and contact links. It features cinematic motion and responsive layouts.
 
-Live Website- https://quiet-meerkat-286dd4.netlify.app
+Live Website- https://sriharan1.netlify.app
 
 ## Features
 
